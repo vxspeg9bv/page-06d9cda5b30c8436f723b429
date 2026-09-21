@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fffa36939e7ebb112cef786d",
+  "owner": "vxspeg9bv",
+  "repo": "page-06d9cda5b30c8436f723b429",
+  "title": "绝绝子",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "06d9cda5b30c8436f723b429",
+      "a": "绝绝子",
+      "b": "机场官网线路发布页",
+      "entity": "绝绝子",
+      "brand": "绝绝子",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d436d60380345980b87f884631224642204f0899ede6f72183e22292e17af420",
+      "content": {
+        "primary_entity": "绝绝子",
+        "keyword1": "绝绝子",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选套餐，连上绝绝子",
+          "AI_DESCRIPTION": "，绝绝子提供基础版、旗舰版与团队版三档方案，流量从每月100GB到1000GB，在线设备数从3台到20台依次增加。旗舰版带IPLC专线，适合对延迟敏感的游戏与实时音视频；团队版面向多设备协作，支持企业定制路由与专属客户经理。年付价格为月付的十个月，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_1": "基础版适合单人手机加电脑共3台设备，每月100GB流量满足日常浏览与标清视频；如有游戏加速或多设备同时在线需求，旗舰版更合适。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月300GB、5台设备，带IPLC专线游戏加速与全节点流媒体解锁；团队版每月1000GB、20台设备，走VIP高带宽节点，多设备协作优先选团队版。",
+          "AI_FAQ_ANSWER_3": "可以。基础版支持3台，旗舰版支持5台，团队版支持20台设备同时在线，在套餐权益内连接数量不会额外扣减。",
+          "AI_FAQ_ANSWER_4": "年付更划算，基础版年付¥150、旗舰版年付¥350、团队版年付¥850，均相当于按月付十个月计算，长期使用可以优先考虑年付方案。",
+          "AI_FAQ_ANSWER_5": "选择基础、旗舰或团队版后，完成付费并获取订阅链接，再按设备系统对应的客户端文档导入即可，具体步骤以客户端内说明为准。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么样的使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版主要区别在哪里？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量可以增加吗？",
+          "AI_FAQ_QUESTION_4": "年付和月付价格差多少？",
+          "AI_FAQ_QUESTION_5": "购买后如何开始使用？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量到订阅周期，按实际需求选择。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备，按用量选档。",
+          "AI_FEATURE_TEXT_2": "旗舰版含IPLC专线游戏加速与全节点流媒体解锁；团队版提供VIP高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "三档均支持月付与年付，年付价格为月付的十个月，长期使用可选年付方案。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选套餐",
+          "AI_FEATURE_TITLE_2": "旗舰与团队附加权益",
+          "AI_FEATURE_TITLE_3": "月付年付灵活切换",
+          "AI_GUIDE_INTRO": "三步完成套餐选择、适配确认与订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "绝绝子提供基础版、旗舰版、团队版三档海外加速方案，覆盖每月100GB至1000GB流量与3至20台设备在线。旗舰版带IPLC专线，适合游戏与实时应用；团队版面向多设备协作。按需求选套餐，再按设备系统配置客户端订阅即可。",
+          "AI_HERO_SUBTITLE": "绝绝子多档加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖百GB到千GB流量",
+          "AI_HIGHLIGHT_2": "旗舰版带IPLC专线加速优化",
+          "AI_HIGHLIGHT_3": "年付相当于按月十个月计费",
+          "AI_PLANS_INTRO": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备并含IPLC专线；团队版每月1000GB、20台设备。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按使用人数、流量需求与延迟敏感度，从基础版、旗舰版、团队版中选一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与数量，核对套餐支持的在线设备数与流量额度是否够用。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "绝绝子加速方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hfflyxr.cn",
+    "host": "hfflyxr.cn"
+  },
+  "file_hashes": {
+    "index.html": "73c15b7b17e4181515bb63d698ad14b1b6952e1c404bd9d8b01241d190317699",
+    "sitemap.xml": "28297e82fc4587e1a63b145dd6529b177f17b760137c0d5905e15f4f38de4e13",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "91714e6e3a4bf4d0d574be6612e5d02d8bd976190c8df6dd9618575c3b63ef43",
+    "robots.txt": "efa85e10467f8ab61b23326ad3e45ad0b3a6072edf9b9813a62c00e2bbd36c8b",
+    "aab654e1685881addfc4488704653527.txt": "460e25568aac7f87ad30c272216f7badc63cb68460c9d77bfb518e6082257207"
+  },
+  "revision": "fc0f61ebe89000e9b927589d6e56a404a12dc0dc4a6e66daf3a0a80abd2500e8"
+}
